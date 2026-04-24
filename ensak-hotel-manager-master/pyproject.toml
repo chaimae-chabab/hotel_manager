@@ -1,0 +1,26 @@
+[project]
+name = "hotel-manager"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+  "matplotlib>=3.10.8",
+  "mysql-connector-python>=9.5.0",
+  "numpy>=2.3.5",
+  "pandas>=2.3.3",
+  "python-dotenv>=1.2.1",
+  "sqlalchemy>=2.0.45",
+  "streamlit>=1.52.1",
+]
+
+[dependency-groups]
+dev = ["poethepoet>=0.38.0"]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+
+[tool.poe.tasks]
+dev = "streamlit run src/Home.py"
+setup-db = "src/db/setup.py"
